@@ -1,0 +1,1 @@
+{"name":"click-path","version":"1.0.0","private":true,"license":"MIT","scripts":{"test":"node --test click-path.test.mjs"},"type":"module","dependencies":{"playwright-core":"1.65.0"}}

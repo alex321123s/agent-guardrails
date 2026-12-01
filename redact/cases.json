@@ -1,0 +1,13 @@
+[
+ ["GET https://graph.facebook.com/v21.0/me?fields=name&access_token=EAAPfakeFAKE1234567890abcdefXYZ&x=1", "access_token=[redacted]&x=1"],
+ ["('error', 'Malformed access token EAAPfakeFAKE1234567890abcdefXYZ___EAAPotherFAKE0987654321zyx')", "Malformed access token [redacted]')"],
+ ["{\"access_token\":\"IGAAfakeFAKE1234567890abcdef_-XYZ\",\"token_type\":\"bearer\"}", "{\"access_token\":\"[redacted]\",\"token_type\":\"bearer\"}"],
+ ["curl -H \"Authorization: Bearer THAAfakeFAKE1234567890abcdef\" https://graph.threads.net/me", "Authorization: [redacted]"],
+ ["client_secret=abcDEF1234567890ghij&refresh_token=1//0fakeFAKE1234567890abcdefgh", "client_secret=[redacted]&refresh_token=[redacted]"],
+ ["{\\\"refresh_token\\\":\\\"zzFAKErefresh1234567890\\\"}", "refresh_token\\\":\\\"[redacted]"],
+ ["oops THAAfakeFAKE1234567890abcdefghijk end", "oops [redacted] end"],
+ ["x Qm9vYXZhbGFrc2RqZmxha3NqZGZsa2Fqc2RmbGtqYXNkZmxrM2ZBQUZ1 y", "x [redacted] y"],
+ ["max_tokens: 1024, token_type=bearer, tokens=5", "max_tokens: 1024, token_type=bearer, tokens=5"],
+ ["/home/user/.cache/app/projects/-home-user/93821985-b813-4f00-be63-93fcf461eafd.jsonl", "93821985-b813-4f00-be63-93fcf461eafd.jsonl"],
+ ["commit 51f2727a0dfc674c4d762fab3ba57625740abcd1 ok", "51f2727a0dfc674c4d762fab3ba57625740abcd1"]
+]
